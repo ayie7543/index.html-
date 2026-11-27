@@ -1,0 +1,6 @@
+{
+  "name": "SGSS 360 FLOAT",
+  "description": "Aplikasi pengesahan lokasi dan Customer ID SGSS 360 FLOAT dengan imbasan kamera OCR, muat naik fail harian (PDF/XLSX/CSV/JSON), dan eksport laporan.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

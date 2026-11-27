@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SGSS 360 FLOAT</string>
+    <string name="verification_status_label">Status Pengesahan Harian</string>
+    <string name="scan_camera_ocr">Imbas Kamera / OCR</string>
+    <string name="scan_camera_subtitle">Auto-Tanda &quot;BETUL&quot;</string>
+    <string name="upload_daily_file">Muat Naik Fail Harian</string>
+    <string name="upload_daily_subtitle">PDF, Excel, CSV atau JSON</string>
+    <string name="search_placeholder">Cari Customer ID, Location ID, atau Nama…</string>
+    <string name="clear_search">Padam</string>
+    <string name="add_record">Tambah Rekod</string>
+    <string name="empty_state_title">Tiada Rekod Ditemui</string>
+    <string name="empty_state_subtitle">Tiada padanan untuk carian atau penapis semasa. Cuba kata kunci lain atau tambah rekod baharu.</string>
+    <string name="footer_title">SGSS 360 FLOAT Verification System</string>
+    <string name="footer_copyright">© 2026 Ayie.tech</string>
+</resources>
